@@ -62,6 +62,8 @@ The software product is intended for Telegram users who want to save their time 
 . Processing of user requests
 . Aggregation and processing of data from sources
 . Following schedule of tasks
+. Dialoge interface: user answer to bot\'s questions
+. User should be able to check their settings
 
 == Key Milestones
 

@@ -106,3 +106,10 @@ Main sources of information (news, weather reports, etc) via dedicated API servi
 == Development Model
 
 Implementing the project we will use the following development model: SCRUM.
+
+Our sprint length will be one week, this will help to achieve maximum flexibility in development process.
+
+As a help, we will use Kanban board, hosted on GitHub.
+
+For daily meetings we will use Zoom for teleconferencing.
+As for additional meetings, they will be assembled in cases of failing to keep up with schedule or serious changes in plans.

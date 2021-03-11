@@ -1,0 +1,88 @@
+= News Bot for Telegram Messenger: Weekly report
+:organization: Saint Petersburg Electrotechnical University «LETI»
+:hide-uri-scheme:
+:revealjs_theme: solarized
+:revealjsdir: https://cdn.jsdelivr.net/npm/reveal.js@3.9.2
+:revealjs_slideNumber: true
+:revealjs_mouseWheel: true
+
+== Project Charter
+
+=== Project goals and vision
+
+The software product is intended for Telegram users who want to save their time on checking news and some other important things such as currency exchange rate and local weather conditions.
+
+=== Project description
+
+Our bot is using Telegram Bot API to provide users their desired information. In the background Bot uses it\'s schedule to poll information sources, caches important data in our PostgreSQL instance.
+
+== Architecture, High Level Design
+
+* Python programming language
+** aiogram framework
+* PostgreSQL DBMS
+* Ubuntu Linux as bot server OS
+* Information from API services
+** https://newsapi.org[News API]
+** https://openweathermap.org[Open Weather Map]
+
+== Organizational Structure
+
+Project manager: Daniil Murray
+
+.Project Staff
+|===
+| Project role | Number of employees
+
+| Developers
+| 4
+
+| Testers
+| 1
+
+| CM
+| 1
+|===
+
+== Communication Model
+
+* Daily meetings in Zoom teleconference service
+* Kanban board on GitHub
+
+== Key Accomplishments for Reporting Period
+
+== Schedule Accuracy
+
+=== Past
+
+|===
+| Past Accomplishments | Plan | Actual
+
+|===
+
+=== Future
+
+|===
+| Future Milestones | % | Plan | Forecast
+
+|===
+
+== Personal Results
+
+=== Team member 1
+
+=== Team member 2
+
+=== Team member 3
+
+== Staffing
+
+== Development
+
+== Testing
+
+== Quality metrics
+
+== Risks and Issues
+
+== Plans for future Reporting Period

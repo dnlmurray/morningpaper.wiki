@@ -126,6 +126,23 @@ The software product is intended for Telegram users who want to save their time 
 Python as programming language, aiogram as bot development framework; PostgreSQL as SQL DBMS; Ubuntu Linux as OS for bot.
 Main sources of information (news, weather reports, etc) via dedicated API services (e.g. https://newsapi.org).
 
+Python was chosen because it is multi-paradigm programming language with extensive list of available libraries, which offers a great flexibility during development.
+Every team member knows it, although not everyone have used it for big projects (see <<Project Risks>>).
+
+Our bot framework of choice, called aiogram is stable and popular framework for Telegram API and Telegram Bot API.
+It is built around Python's standart `asyncio` library for asynchronous programs.
+
+PostgreSQL is popular DBMS. One of team members have some expirience with it.
+
+Ubuntu is very popular Linux distribution. 
+It is widely available for use in many virtual private servers.
+Our VPS provider of choice is Digital Ocean.
+
+Setup of server will be done with configuration management and application deployment tool Ansible.
+With it our team will be able to easily redeploy bot on any other server.
+
+As an additional layer of platform independence, we will use Docker.
+
 == Configuration and Change Management
 
 Our version control system is Git, with remote origin on https://github.com/dnlmurray/morningpaper/[GitHub].

@@ -173,6 +173,11 @@ Also it will make deployment even easier.
 
 == Project Risks
 
+In our project where are following risks:
+
+* Lack of expirience of team members with Python and Telegram Bot development
+* Sources API limits (might require additional expenses for more advanced API plans)
+
 == Project Schedule (Gant Diagram)
 
 == Test Plan

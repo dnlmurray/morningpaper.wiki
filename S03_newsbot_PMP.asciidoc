@@ -145,7 +145,29 @@ As an additional layer of platform independence, we will use Docker.
 
 == Configuration and Change Management
 
+=== Version management
+
 Our version control system is Git, with remote origin on https://github.com/dnlmurray/morningpaper/[GitHub].
+
+Using Git-Flow branching model in its fullest would be rather excessive. This is why we will use the following branching model.
+
+We will use `main` branch as our only release branch, it will contain code that could (and will) be deployed as our bot.
+Also this branch will containg hotfixes.
+
+The `develop` branch will accumulate all new features before merging into `main` and will be automatically tested.
+
+Feature branches with `feature/` prefix are places where new features of bot are developed.
+All merges into `develop` and `main` shoul be with `--no-ff` option.
+
+=== Server configuration
+
+In order to speed up server administration we will use Ansible.
+This will allow us perform automated server installation and bot deployment.
+
+Bot will be running in Docker container.
+Using Docker will make testing and production environments more consistent.
+Another benefit from using it is ability to use some pre-configured containers with databases.
+Also it will make deployment even easier.
 
 == Project Specific Process, Quality Plan, Metrics
 

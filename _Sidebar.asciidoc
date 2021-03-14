@@ -13,3 +13,5 @@ https://github.com/dnlmurray/morningpaper/wiki/S03_newsbot_PMP[Project Managemen
 https://github.com/dnlmurray/morningpaper/wiki/S03_newsbot_WR1[Week 1]
 
 https://github.com/dnlmurray/morningpaper/wiki/S03_newsbot_WR2[Week 2]
+
+https://github.com/dnlmurray/morningpaper/wiki/S03_newsbot_WR3[Week 3]

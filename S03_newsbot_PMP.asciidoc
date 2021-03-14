@@ -67,6 +67,25 @@ The software product is intended for Telegram users who want to save their time 
 
 == Detail Requirements
 
+. Processing of user requests
+.. Bot is responding to user actions (commands)
+. Aggregation and processing of data from sources
+.. Fetching data from sources
+.. Processing data:
+... filtering pieces of data that will be needed
+... caching data
+... compiling data for each user according their needs
+... formatting messages for users
+. Following schedule of tasks
+.. Sending user most recent information
+.. Sending user data as closely as possible for user desired time
+. Dialoge interface: user answer to bot\'s questions
+.. User starts setup conversation with special command
+.. Bot asks relevant questions
+.. Bot analyzes uses's answers and saves according settings
+. User should be able to check their settings
+.. Special "review" command should be awailable
+
 == Work Breakdown Structure and Efforts Estimation
 
 == Key Milestones

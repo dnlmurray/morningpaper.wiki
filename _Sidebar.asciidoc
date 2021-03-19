@@ -6,6 +6,8 @@ https://github.com/dnlmurray/morningpaper/wiki[Home]
 
 https://github.com/dnlmurray/morningpaper/wiki/S03_newsbot_SoW[Statement of Work]
 
+https://drive.google.com/file/d/1Iq7kl48T1Fcr-F8s40G0qLhc6b-Lbnlg/view?usp=sharing[Kick-off Meeting]
+
 https://github.com/dnlmurray/morningpaper/wiki/S03_newsbot_PMP[Project Management Plan]
 
 == Weekly Reports

@@ -79,22 +79,22 @@ This includes filtering user-specific topics and keywords.
 . Following schedule of tasks
 .. Sending user most recent information
 +
-News are considered "fresh" if they were recieved in last 24 hours.
+News are considered "fresh" if they were received in last 24 hours.
 .. Sending user data as closely as possible for user desired time
 +
 User is setting one specific time at which they want to view news.
-. Dialoge interface: user answer to bot\'s questions
+. Dialogue interface: user answer to bot\'s questions
 .. User starts setup conversation with special command
 .. Bot asks relevant questions
-.. Bot analyzes uses's answers and saves according settings
+.. Bot analyzes user's answers and saves according settings
 . User should be able to check their settings
-.. Special "review" command should be awailable
+.. Special "review" command should be available
 
 Here we will provide possible (but not necessarily final) list of commands for bot with short descriptions. 
 
 .Minimal list of commands
 - Start: required by Telegram to initiate user-bot dialog
-- SetTopics: allows user to specify required news topict
+- SetTopics: allows user to specify required news topic
 - SetCurrency: allows user to view currency exchange rates
 - SetCity: allows user to get weather in their city
 - SetTime: allows user to specify time at which bot should send news
@@ -140,7 +140,7 @@ Table here contains only main categories.
 | 4
 | 27.04.2021
 | 17.05.2021
-| Prototype/Fully functional version, updated PMP
+| Prototype/A fully functional version, updated PMP
 
 | 5
 | 18.05.2021
@@ -159,12 +159,12 @@ Python as programming language, aiogram as bot development framework; PostgreSQL
 Main sources of information (news, weather reports, etc) via dedicated API services (e.g. https://newsapi.org).
 
 Python was chosen because it is multi-paradigm programming language with extensive list of available libraries, which offers a great flexibility during development.
-Every team member knows it, although not everyone have used it for big projects (see <<Project Risks>>).
+Every team member knows it, although not everyone has used it for big projects (see <<Project Risks>>).
 
 Our bot framework of choice, called aiogram is stable and popular framework for Telegram API and Telegram Bot API.
-It is built around Python's standart `asyncio` library for asynchronous programs.
+It is built around Python's standard `asyncio` library for asynchronous programs.
 
-PostgreSQL is popular DBMS. One of team members have some expirience with it.
+PostgreSQL is a popular DBMS. One of team members have some experience with it.
 
 Ubuntu is very popular Linux distribution. 
 It is widely available for use in many virtual private servers.
@@ -184,17 +184,17 @@ Our version control system is Git, with remote origin on https://github.com/dnlm
 Using Git-Flow branching model in its fullest would be rather excessive. This is why we will use the following branching model.
 
 We will use `main` branch as our only release branch, it will contain code that could (and will) be deployed as our bot.
-Also this branch will containg hotfixes.
+Also this branch will contain hotfixes.
 
 The `develop` branch will accumulate all new features before merging into `main` and will be automatically tested.
 
 Feature branches with `feature/` prefix are places where new features of bot are developed.
-All merges into `develop` and `main` shoul be with `--no-ff` option.
+All merges into `develop` and `main` should be with `--no-ff` option.
 
 === Server configuration
 
 In order to speed up server administration we will use Ansible.
-This will allow us perform automated server installation and bot deployment.
+This will allow us to perform automated server installation and bot deployment.
 
 Bot will be running in Docker container.
 Using Docker will make testing and production environments more consistent.
@@ -234,7 +234,7 @@ In order to monitor project development and product quality, we will use some di
 
 In our project where are following risks:
 
-* Lack of expirience of team members with Python and Telegram Bot development
+* Lack of experience of team members with Python and Telegram Bot development
 * Sources API limits (might require additional expenses for more advanced API plans)
 
 == Project Schedule (Gant Diagram)

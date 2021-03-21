@@ -208,6 +208,33 @@ Also it will make deployment even easier.
 
 == Project Specific Process, Quality Plan, Metrics
 
+In order to monitor project development and product quality, we will use some different metrics.
+
+.Project metrics
+- Man-hours:
+** Time spent for development
+** Time spent for writing tests
+** Time spent for manual testing
+- Lines of Code (LoC)
+** LoC in product
+** LoC in tests
+** Total LoC
+** Defect density (number of bugs per 1000 LoC)
+- Issues
+** Number of open issues
+** Number of 'bug' issues
+** Number of closed issues
+** Total number of issues
+- Tests
+** Number of test cases
+** Code coverage %
+- Database
+** Number of records
+** Occupied disc space
+- Bot
+** Number of users
+** Number of implemented commands
+
 == Project Risks
 
 In our project where are following risks:

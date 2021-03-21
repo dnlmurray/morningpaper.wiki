@@ -90,10 +90,22 @@ Full Work Breakdown Structure can be found at our https://docs.google.com/spread
 Table here contains only main categories.
 
 .Work Breakdown Structure
-[cols = "^5, ~, ^15, ^15, ^15, ^15"]
+[cols = "^5, ~, >.^13, >.^13, >.^13, >.^16" options=footer]
 |===
-| # | Description <| Team member 1 efforts, hour <| Team member 2 efforts, hour <| Team member 3 efforts, hour <| Agreen Effort Estimation, man*hour
+.^| # .^| Description <| Team member 1 efforts, hour <| Team member 2 efforts, hour <| Team member 3 efforts, hour <| Agreed Effort Estimation, man*hour
 
+.^| 1  | Project management and other activities               | 36  | 52  | 39  | 42.3
+.^| 2  | Subject area evaluation and study of new technologies | 12  | 12  | 30  | 18.0
+.^| 3  | Requirements gathering                                | 5   | 5   | 5   | 5.0
+.^| 4  | High level design                                     | 10  | 13  | 13  | 12.0
+.^| 5  | Prototype development                                 | 14  | 40  | 30  | 28.0
+.^| 6  | Database development                                  | 4   | 14  | 7   | 8.3
+.^| 7  | System integration                                    | 6   | 11  | 11  | 9.3
+.^| 8  | Bug fixing                                            | 20  | 20  | 20  | 20.0
+.^| 9  | Testing                                               | 27  | 38  | 45  | 36.7
+.^| 10 | Technical documentation                               | 4   | 6   | 6   | 5.3
+
+|    | Total Efforts Estimation                              | 138 | 211 | 206 | 185.0
 |===
 
 == Key Milestones

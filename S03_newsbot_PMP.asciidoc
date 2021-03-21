@@ -134,10 +134,15 @@ During development list of commands could be increased with more specific filter
 
 | 4
 | 27.04.2021
-| 24.05.2021
+| 17.05.2021
 | Prototype/Fully functional version, updated PMP
 
 | 5
+| 18.05.2021
+| 24.05.2021
+| Additional time for testing and bug fixing
+
+| 6
 | 25.05.2021
 | 31.05.2021
 | Course project completed, presentation and final report prepared for defense

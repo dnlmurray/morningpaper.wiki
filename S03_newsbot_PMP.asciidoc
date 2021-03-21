@@ -110,6 +110,16 @@ During development list of commands could be increased with more specific filter
 
 == Work Breakdown Structure and Efforts Estimation
 
+Full Work Breakdown Structure can be found at our https://docs.google.com/spreadsheets/d/1z8uIHiDl-vidIUWvWM0_Qu97tSn3XJ0ql0gCBtGOrOA[Google Drive folder].
+Table here contains only main categories.
+
+.Work Breakdown Structure
+[cols = "^5, ~, ^15, ^15, ^15, ^15"]
+|===
+| # | Description <| Team member 1 efforts, hour <| Team member 2 efforts, hour <| Team member 3 efforts, hour <| Agreen Effort Estimation, man*hour
+
+|===
+
 == Key Milestones
 
 .Key milestones

@@ -69,22 +69,44 @@ The software product is intended for Telegram users who want to save their time 
 
 . Processing of user requests
 .. Bot is responding to user actions (commands)
++
+"Command" means unique for bot sequence of non-whitespace characters starting with "\".
+Telegram and chosen framework are providing additional instruments for working with such commands.
 . Aggregation and processing of data from sources
 .. Fetching data from sources
 .. Processing data:
 ... filtering pieces of data that will be needed
 ... caching data
 ... compiling data for each user according their needs
++
+This includes filtering user-specific topics and keywords.
 ... formatting messages for users
 . Following schedule of tasks
 .. Sending user most recent information
++
+News are considered "fresh" if they were recieved in last 24 hours.
 .. Sending user data as closely as possible for user desired time
++
+User is setting one specific time at which they want to view news.
 . Dialoge interface: user answer to bot\'s questions
 .. User starts setup conversation with special command
 .. Bot asks relevant questions
 .. Bot analyzes uses's answers and saves according settings
 . User should be able to check their settings
 .. Special "review" command should be awailable
+
+Here we will provide possible (but not necessarily final) list of commands for bot with short descriptions. 
+
+.Minimal list of commands
+- Start: required by Telegram to initiate user-bot dialog
+- SetTopics: allows user to specify required news topict
+- SetCurrency: allows user to view currency exchange rates
+- SetCity: allows user to get weather in their city
+- SetTime: allows user to specify time at which bot should send news
+- Review: allows user to review their current settings
+- Help: prints list of commands and information about bot
+
+During development list of commands could be increased with more specific filtering commands.
 
 == Work Breakdown Structure and Efforts Estimation
 

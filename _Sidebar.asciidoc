@@ -10,6 +10,8 @@ https://drive.google.com/file/d/1Iq7kl48T1Fcr-F8s40G0qLhc6b-Lbnlg/view?usp=shari
 
 https://github.com/dnlmurray/morningpaper/wiki/S03_newsbot_PMP[Project Management Plan]
 
+https://docs.google.com/spreadsheets/d/1z8uIHiDl-vidIUWvWM0_Qu97tSn3XJ0ql0gCBtGOrOA[Work Breakdown Structure]
+
 == Weekly Reports
 
 https://github.com/dnlmurray/morningpaper/wiki/S03_newsbot_WR1[Week 1]

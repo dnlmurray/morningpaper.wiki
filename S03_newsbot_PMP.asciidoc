@@ -10,32 +10,13 @@
 .Project team
 [cols = "25, 10, 25, ~"]
 |===
-| Name | Group | Project role | Contact information
+| Name                   | Group | Project role      | Contact information
 
-| Drobchenko Polina
-| 6308
-| developer, tester
-| polinadrobchenko2560@gmail.com
-
-| Egorov Pavel
-| 6308
-| CM, developer
-| pavel.egorov.4227@yandex.ru
-
-| Murray Daniil
-| 6308
-| PM, developer
-| murrayspda@outlook.com
-
-| Filippov Evgeny
-| --
-| teacher
-| e.philippov.leti@mail.ru
-
-| Peshekhonov Konstantin
-| --
-| teacher
-| peshekhonov.k@gmail.com
+| Drobchenko Polina      | 6308  | developer, tester | polinadrobchenko2560@gmail.com
+| Egorov Pavel           | 6308  | CM, developer     | pavel.egorov.4227@yandex.ru
+| Murray Daniil          | 6308  | PM, developer     | murrayspda@outlook.com
+| Filippov Evgeny        | --    | teacher           | e.philippov.leti@mail.ru
+| Peshekhonov Konstantin | --    | teacher           | peshekhonov.k@gmail.com
 |===
 
 ifdef::backend-pdf[<<<]
@@ -120,37 +101,14 @@ Table here contains only main categories.
 .Key milestones
 [cols = "^5, ^15, ^15, ~"]
 |===
-| # | Start date | End date | Description
+| # | Start date | End date   | Description
 
-| 1
-| 22.02.2021
-| 01.03.2021
-| SoW developed and reviewed
-
-| 2
-| 02.03.2021
-| 22.03.2021
-| PMP developed
-
-| 3
-| 23.03.2021
-| 26.04.2021
-| Project prototype
-
-| 4
-| 27.04.2021
-| 17.05.2021
-| Prototype/A fully functional version, updated PMP
-
-| 5
-| 18.05.2021
-| 24.05.2021
-| Additional time for testing and bug fixing
-
-| 6
-| 25.05.2021
-| 31.05.2021
-| Course project completed, presentation and final report prepared for defense
+| 1 | 22.02.2021 | 01.03.2021 | SoW developed and reviewed
+| 2 | 02.03.2021 | 22.03.2021 | PMP developed
+| 3 | 23.03.2021 | 26.04.2021 | Project prototype
+| 4 | 27.04.2021 | 17.05.2021 | Prototype/A fully functional version, updated PMP
+| 5 | 18.05.2021 | 24.05.2021 | Additional time for testing and bug fixing
+| 6 | 25.05.2021 | 31.05.2021 | Course project completed, presentation and final report prepared for defense
 |===
 
 == Chosen Technology and Development Framework

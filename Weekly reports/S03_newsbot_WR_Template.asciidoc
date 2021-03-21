@@ -34,14 +34,9 @@ Project manager: Daniil Murray
 |===
 | Project role | Number of employees
 
-| Developers
-| 4
-
-| Testers
-| 1
-
-| CM
-| 1
+| Developers | 3
+| Testers    | 1
+| CM         | 1
 |===
 
 == Communication Model
@@ -84,5 +79,10 @@ Project manager: Daniil Murray
 == Quality metrics
 
 == Risks and Issues
+
+In our project where are following risks:
+
+* Lack of experience of team members with Python and Telegram Bot development
+* Sources API limits (might require additional expenses for more advanced API plans)
 
 == Plans for future Reporting Period

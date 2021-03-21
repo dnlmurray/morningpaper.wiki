@@ -22,11 +22,6 @@
 | CM, developer
 | pavel.egorov.4227@yandex.ru
 
-| Laponina Lyubov
-| 6308
-| developer
-| laponinaluba@gmail.com
-
 | Murray Daniil
 | 6308
 | PM, developer

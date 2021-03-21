@@ -212,3 +212,13 @@ Color-coding:
 image::gantt.png[Gantt Chart]
 
 == Test Plan
+
+Our main goal for testing is following Continuous Integration (CI) practices.
+This means that our code will be accompanied by unit and integration tests for automatic testing.
+
+Having wide variety of test cases with good code coverage will allow us to find many bugs quicker than waiting for specialized tester.
+But this does not mean that code should not be tested by a human.
+After all, it is next to impossible to automatically test User Experience (UX).
+
+Our test plan is following: automatic testing during development and periodic manual testing by one of the team members;
+and all team manual testing after finishing main development and before project presentation.

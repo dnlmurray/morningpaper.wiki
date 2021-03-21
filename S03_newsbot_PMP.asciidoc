@@ -195,6 +195,20 @@ In our project where are following risks:
 * Lack of experience of team members with Python and Telegram Bot development
 * Sources API limits (might require additional expenses for more advanced API plans)
 
-== Project Schedule (Gant Diagram)
+== Project Schedule (Gantt Chart)
+
+Gantt Chart for the project is presented on figure <<fig-gantt>>.
+Full-size image is available in our https://drive.google.com/file/d/1mvoll12-WzQz1Y9i06b4MkMj8Ix3uvJa/view?usp=sharing[Google Drive folder].
+
+Color-coding:
+
+- green: documentation work
+- blue: architecture design
+- red: programming
+- yellow: testing and debugging
+
+[#fig-gantt]
+.Gantt Chart
+image::gantt.png[Gantt Chart]
 
 == Test Plan

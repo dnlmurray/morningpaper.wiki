@@ -1,0 +1,38 @@
+= News Bot for Telegram Messenger: Architecture
+:organization: Saint Petersburg Electrotechnical University «LETI»
+:title-page:
+:toc:
+:sectnums:
+:hide-uri-scheme:
+:pdf-theme: gost-like
+:pdf-themesdir: {docdir}
+
+== Basic Architecture
+
+Our team believes that in such project certain amount of planning needs to be done in order to save time and effort later. After discussions we came with the general design on <<#basic, this figure>>.
+
+[#basic]
+.Basic Architecture
+image::basic_architecture.png[]
+
+There are few "modules" -- specialized units, that could be implemented as classes inside monolithic app, or as seperate apps in microservice architecture. Though, our team decided to use first variant with monolithic application since our bot will not be big enough.
+
+.Modules list
+Negotiator:: This module is the interactive one. It is responsible for interactions with user: it processes commands from user and sends them formatted messages with news.
+Scheduler:: This module is responsible for keeping our bot useful, it runs Collector and Compiler modules according to users preferences.
+Collector:: This module is fetching news from API services and stores information in our DB for further processing.
+Compiler:: This module processes news from database, makes news reports for users and passes data structures to Negotiator module.
+
+== Database Design
+
+Our current database schema is presented on <<#database, following figure>>.
+
+[#database]
+.Database Schema (made in pgModeler)
+image::db-schema.png[]
+
+Tables `news_types`, `sources` are auxiliary. 
+
+Table `news` contains information about news articles, that could be sent to our users. We are saving following data: heading and summary of the news report, its author and source, with timestamp of news publication.
+
+Table `users` contains necessary information about our users, that is Telegram user id. Tables `topics` and `users` are connected with many-to-many  relationship, which transformed by pgModeler into link table for mapping users to their preferred topics.

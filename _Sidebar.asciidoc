@@ -2,6 +2,8 @@
 
 https://github.com/dnlmurray/morningpaper/wiki[Home]
 
+https://github.com/dnlmurray/morningpaper/wiki/architecture[Architecture]
+
 == Planning
 
 https://github.com/dnlmurray/morningpaper/wiki/S03_newsbot_SoW[Statement of Work]

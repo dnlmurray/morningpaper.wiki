@@ -136,6 +136,8 @@ It is built around Python's standard `asyncio` library for asynchronous programs
 
 PostgreSQL is a popular DBMS. One of team members have some experience with it.
 
+We will use ORM library SQLAlchemy to help with making queries to database from our bot.
+
 Ubuntu is very popular Linux distribution. 
 It is widely available for use in many virtual private servers.
 Our VPS provider of choice is Digital Ocean.

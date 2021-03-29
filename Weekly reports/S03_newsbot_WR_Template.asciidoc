@@ -85,5 +85,6 @@ In our project where are following risks:
 
 * Lack of experience of team members with Python and Telegram Bot development
 * Sources API limits (might require additional expenses for more advanced API plans)
+* Bad architecture choices
 
 == Plans for future Reporting Period

@@ -89,7 +89,7 @@ Database schema development
 
 Total LoC in repository: 264
 
-Total Efforts (hours): 2
+Total Efforts (hours): 7
 
 == Risks and Issues
 

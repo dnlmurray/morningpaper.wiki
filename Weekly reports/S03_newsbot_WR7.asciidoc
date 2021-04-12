@@ -98,3 +98,7 @@ In our project where are following risks:
 * Further delays due to busy team members
 
 == Plans for future Reporting Period
+
+Continue development of Negotiator, Scheduler and Collector modules.
+
+Finalize database schema design.

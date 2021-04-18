@@ -73,7 +73,7 @@ We expect to overcome delay due next week.
 | Project prototype | 15 | 23.03.2021 | 26.04.2021
 | Full version, updated PMP | 0 | 27.04.2021 | 17.05.2021
 | Additional testing and bug fixing | 0 | 18.05.2021 | 24.05.2021
-| Project completed and ready for defence | 0 | 25.05.2021 | 31.05.2021
+| Project completed and ready for defense | 0 | 25.05.2021 | 31.05.2021
 |===
 
 == Personal Results
@@ -102,7 +102,7 @@ Some manual testing was performed.
 == Intermediate results
 
 In current state of development, only small part of work can be visible.
-This part is following screenshot of bot answeting to user commands with stubs.
+This part is following screenshot of bot answering to user commands with stubs.
 
 .Bot interaction on early stages of development
 image::negotiator_stubs.png[]

@@ -29,3 +29,5 @@ https://github.com/dnlmurray/morningpaper/wiki/S03_newsbot_WR5[Week 5]
 https://github.com/dnlmurray/morningpaper/wiki/S03_newsbot_WR6[Week 6]
 
 https://github.com/dnlmurray/morningpaper/wiki/S03_newsbot_WR7[Week 7]
+
+https://github.com/dnlmurray/morningpaper/wiki/S03_newsbot_WR8[Week 8]

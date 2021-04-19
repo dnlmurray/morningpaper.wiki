@@ -87,12 +87,12 @@ We expect to overcome delay due next week.
 == Staffing
 
 .Time spent on project
-image::metrics/staffing.png[]
+image::../metrics/staffing.png[]
 
 == Development
 
 .Lines of Code in project
-image::metrics/loc.png[]
+image::../metrics/loc.png[]
 
 == Testing
 
@@ -105,7 +105,7 @@ In current state of development, only small part of work can be visible.
 This part is following screenshot of bot answering to user commands with stubs.
 
 .Bot interaction on early stages of development
-image::screenshots/negotiator_stubs.png[]
+image::../screenshots/negotiator_stubs.png[]
 
 == Risks and Issues
 

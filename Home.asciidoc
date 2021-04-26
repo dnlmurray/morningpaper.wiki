@@ -3,3 +3,5 @@
 This is wiki with project morningpaper (aka S03_newsbot) documentation files, such as Statement of Work or Project Management Plan.
 
 Github wiki's are actually git repositories: `git clone git@github.com:dnlmurray/morningpaper.wiki.git`
+
+*Note:* For unknown reasons, there are problems with images in weekly reports on Github. This issue is being investigated. Please clone wiki repo to view metrics (files are in `Weekly reports/metrics`) or contact `pavel.egorov.4227@yandex.ru`, I'll send you PDF version.

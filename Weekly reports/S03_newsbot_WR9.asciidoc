@@ -92,12 +92,12 @@ We are trying to catch up with schedule. While delay has not been fully overcome
 == Staffing
 
 .Time spent on project
-image::../metrics/staffing.png[]
+image::metrics/staffing.png[]
 
 == Development
 
 .Lines of Code in project
-image::../metrics/loc.png[]
+image::metrics/loc.png[]
 
 == Testing
 

@@ -104,8 +104,6 @@ image::../metrics/loc.png[]
 Currently there are no part of project that could be tested with unit tests.
 Some manual testing was performed.
 
-== Quality metrics
-
 == Risks and Issues
 
 In our project where are following risks:

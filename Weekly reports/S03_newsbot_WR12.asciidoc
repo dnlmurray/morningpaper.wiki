@@ -1,0 +1,170 @@
+= News Bot for Telegram Messenger: Weekly report
+:organization: Saint Petersburg Electrotechnical University «LETI»
+:hide-uri-scheme:
+:revealjs_theme: solarized
+:revealjsdir: https://cdn.jsdelivr.net/npm/reveal.js@3.9.2
+:revealjs_slideNumber: true
+:revealjs_mouseWheel: true
+:customcss: tablefix.css
+
+== Project Charter
+
+=== Project goals and vision
+
+The software product is intended for Telegram users who want to save their time on checking news and some other important things such as currency exchange rate and local weather conditions.
+
+=== Project description
+
+Our bot is using Telegram Bot API to provide users their desired information. In the background Bot uses it\'s schedule to poll information sources, caches important data in our PostgreSQL instance.
+
+== Architecture, High Level Design
+
+* Python programming language
+** aiogram framework
+* PostgreSQL DBMS
+* Ubuntu Linux as bot server OS
+* Information from API services
+** https://newsapi.org[News API]
+** https://openweathermap.org[Open Weather Map]
+
+== Organizational Structure
+
+Project manager: Daniil Murray
+
+.Project Staff
+|===
+| Project role | Number of employees
+
+| Developers | 3
+| Testers    | 1
+| CM         | 1
+|===
+
+== Communication Model
+
+* Daily meetings in Zoom teleconference service
+* Kanban board on GitHub
+
+== Key Accomplishments for Reporting Period
+
+* Finished few commands
+* DB improvements
+* Work on Collector module
+
+== Schedule Accuracy
+
+=== Past
+
+|===
+| Past Accomplishments              | Plan       | Actual
+
+| Statement of Work developed       | 01.03.2021 | 01.03.2021
+| Project Management Plan developed | 22.03.2021 | 22.03.2021
+| Project prototype                 | 26.04.2021 | 05.05.2021
+|===
+
+=== Future
+
+|===
+| Future Milestones | % | Plan       | Forecast
+
+
+| Full version, updated PMP               | 45 | 27.04.2021 | 24.05.2021
+| Additional testing and bug fixing       | 0  | 18.05.2021 | 24.05.2021
+| Project completed and ready for defense | 0  | 25.05.2021 | 31.05.2021
+|===
+
+== Personal Results
+
+=== Pavel Egorov
+
+* Finished /topics command
+* Finished /time command
+* Almost finished /currencies command
+* Sheduling design
+
+=== Daniil Murray
+
+* Work on Collector module
+* Work on Compiler module
+
+=== Polina Drobchenko
+
+* Manual testing
+
+== Staffing
+
+.Time spent on project
+image::metrics/staffing.png[]
+
+== Development
+
+.Lines of Code in project
+image::metrics/loc.png[]
+
+We have refactored our project. Most significant thing was duplicated SQL script.
+
+== Testing
+
+Currently we have a few lines to test Collector module.
+
+Other things are tested manually, automated tests are planned.
+
+== Version Control
+
+=== Repository status
+
+Repo address: https://github.com/dnlmurray/morningpaper
+
+|===
+| Author | Commits | Lines changed
+
+| Pavel Egorov  | 37 | 1996
+| Daniil Murray | 6  | 290
+
+| Total         | 43 | 2286
+|===
+
+=== Branches
+
+In main repository there is 2 branches: main and develop.
+
+Developers add their changes to branches starting with `feature/`, then merge into develop with `--no-ff` option.
+
+== Intermediate results
+
+At this stage of development we can show almost all features that could be seen by users.
+
+This includes results of using commands and special Telegram keyboards with predefined variants.
+
+.Example of special Telegram keyboard for /topics command
+image::screenshots/topics_command.png[]
+
+.Example of setting preferred time with /time command
+image::screenshots/time_command.png[]
+
+The action of `/time` command is indeed stored in database:
+
+[source,text]
+----
+morningpaper=# select id, user_id, preferred_time from users where user_id = 178252625;
+ id |  user_id  | preferred_time 
+----+-----------+----------------
+  1 | 178252625 | 12:30:00
+(1 row)
+----
+
+== Risks and Issues
+
+In our project where are following risks:
+
+* Lack of experience of team members with Python and Telegram Bot development
+* Sources API limits (might require additional expenses for more advanced API plans)
+* Bad architecture choices
+
+Main risk: miscalculation of required time for project.
+
+== Plans for future Reporting Period
+
+* Create sheduling module
+* Improve data recieving

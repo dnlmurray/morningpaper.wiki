@@ -1,6 +1,6 @@
 set terminal pngcairo size 17cm, 14cm
 
-set yrange[0:20]
+set yrange[0:30]
 
 set xtics rotate by 90 right
 set xtics scale 0
